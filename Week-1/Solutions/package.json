@@ -1,0 +1,28 @@
+{
+  "name": "week-1-solutions",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI Engineering Week 1 assignment solutions (Express + Gemini + LangChain)",
+  "scripts": {
+    "a1": "node 01-customer-support/index.js",
+    "a2": "node 02-interview-evaluator/index.js",
+    "a3": "node 03-career-research/index.js",
+    "a4": "node 04-university-helpdesk/index.js",
+    "a5": "node 05-expense-assistant/index.js",
+    "a6": "node 06-shopping-advisor/index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "@langchain/core": "^1.5.2",
+    "@langchain/google": "^0.2.18",
+    "@langchain/tavily": "^1.2.1",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "langchain": "^1.6.10",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
